@@ -1,0 +1,75 @@
+[
+    {
+        "id": 1,
+        "machine_type": "M",
+        "condition": "High torque and high tool wear",
+        "symptoms": [
+            "Torque above 55",
+            "Tool wear above 180"
+        ],
+        "fault": "Tool Wear Failure",
+        "action": "Inspect and replace the worn cutting tool",
+        "reasoning": "High tool wear combined with increased torque indicates excessive cutting resistance."
+    },
+    {
+        "id": 2,
+        "machine_type": "M",
+        "condition": "High air and process temperature",
+        "symptoms": [
+            "Air temperature above 303",
+            "Process temperature above 313"
+        ],
+        "fault": "Overheating",
+        "action": "Check cooling system and reduce machine load",
+        "reasoning": "A simultaneous increase in air and process temperature can indicate insufficient cooling."
+    },
+    {
+        "id": 3,
+        "machine_type": "M",
+        "condition": "Low rotational speed and high torque",
+        "symptoms": [
+            "Rotational speed below 1350",
+            "Torque above 55"
+        ],
+        "fault": "Bearing Degradation",
+        "action": "Inspect bearing condition and lubrication",
+        "reasoning": "Reduced rotational speed under high torque can indicate increasing mechanical resistance from bearing degradation."
+    },
+    {
+        "machine_type": "M",
+        "condition": "Unusual vibration during high-speed operation",
+        "symptoms": [
+            "High vibration",
+            "Abnormal noise",
+            "Reduced rotational stability"
+        ],
+        "fault": "Bearing Degradation",
+        "action": "Inspect bearing lubrication and alignment",
+        "reasoning": "Experienced technicians recognize abnormal vibration and noise as early indicators of bearing degradation.",
+        "id": 4
+    },
+    {
+        "machine_type": "M",
+        "condition": "High vibration during high-speed operation",
+        "symptoms": [
+            "High vibration during high-speed operation"
+        ],
+        "fault": "Bearing Degradation",
+        "action": "Inspect bearing lubrication and alignment",
+        "reasoning": "Experienced technicians recognize abnormal vibration and noise as early indicators of bearing degradation.",
+        "id": 5
+    },
+    {
+        "machine_type": "M",
+        "condition": "High vibration during high-speed operation",
+        "symptoms": [
+            "High vibration",
+            "abnormal noise",
+            "reduced rotational stability"
+        ],
+        "fault": "Bearing Degradation",
+        "action": "Inspect bearing lubrication and alignment",
+        "reasoning": "Experienced technicians recognize abnormal vibration and noise as early indicators of bearing degradation.",
+        "id": 6
+    }
+]
